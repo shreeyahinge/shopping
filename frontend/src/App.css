@@ -1,0 +1,97 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f2f6ff;
+}
+
+.App {
+  text-align: center;
+  padding: 20px;
+}
+
+h1 {
+  color: #1d3557;
+}
+
+.auth-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.box {
+  background-color: white;
+  width: 320px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px gray;
+}
+
+input {
+  width: 90%;
+  padding: 12px;
+  margin: 8px;
+  border: 1px solid gray;
+  border-radius: 6px;
+}
+
+button {
+  padding: 10px 18px;
+  margin: 8px;
+  border: none;
+  border-radius: 6px;
+  background-color: #1d3557;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #457b9d;
+}
+
+.search {
+  width: 50%;
+}
+
+.products {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: white;
+  width: 250px;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 0 8px gray;
+}
+
+.card img {
+  width: 180px;
+  height: 150px;
+}
+
+.cart,
+.order {
+  background-color: white;
+  width: 60%;
+  margin: 15px auto;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 0 8px gray;
+}
+
+@media (max-width: 600px) {
+  .search,
+  .cart,
+  .order {
+    width: 90%;
+  }
+
+  .box {
+    width: 90%;
+  }
+}
